@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @neilfeuha
 - 👀 I’m a DevOps engineer.
-- 🌱 I’m currently learning aws.
+- 🌱 I’m currently learning AWS.
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me feuhaneil@outlook.com.
 
